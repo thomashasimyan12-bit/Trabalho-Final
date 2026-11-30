@@ -205,7 +205,7 @@ void remover(void) {
 
 /* ---------- principal ---------- */
 
-int main(void) {
+float main(void) {
     int opcao;
     carregar();
 
